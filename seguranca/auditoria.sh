@@ -52,7 +52,7 @@ echo ""
 # 3. Skills de fontes desconhecidas
 echo "--- 3. Skills instaladas ---"
 CLAWHUB_ENABLED=$(openclaw skills list 2>/dev/null | grep "clawhub" | grep "ready\|enabled")
-UNKNOWN_SKILLS=$(openclaw skills list 2>/dev/null | grep "✓ ready\|√ ready" | grep -v "openclaw-bundled\|openclaw-extra")
+UNKNOWN_SKILLS=$(openclaw skills list 2>/dev/null | grep "ready" | grep -v "openclaw-bundled\|openclaw-extra\|Skills (")
 if [ -n "$CLAWHUB_ENABLED" ]; then
   fail "Skill 'clawhub' está ativa (marketplace de risco)"
   echo "   Correção: openclaw skills disable clawhub"
