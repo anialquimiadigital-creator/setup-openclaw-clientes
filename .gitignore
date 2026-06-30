@@ -1,0 +1,6 @@
+.env
+*.env
+openclaw.json
+*.key
+*.token
+secrets/
